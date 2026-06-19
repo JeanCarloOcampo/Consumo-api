@@ -1,0 +1,13 @@
+<div class="page-container">
+  <header class="page-header">
+    <h2>Albums</h2>
+    <span class="counter-badge">{{ albums.length || 0 }} items</span>
+  </header>
+
+  <main class="albums-grid">
+    <app-album-card
+      *ngFor="let item of albums"
+      [album]="item">
+    </app-album-card>
+  </main>
+</div>
